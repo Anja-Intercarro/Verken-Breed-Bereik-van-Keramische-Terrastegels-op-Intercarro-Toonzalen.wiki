@@ -1,0 +1,1 @@
+Op zoek naar kwaliteit tegels voor uw huis? Bij intercarro u een breed bereik van [Keramische terrastegels](https://www.intercarro.be/materialen/keramische-tegels/) verkrijgbaar in verschillende vormen, diktes en maten. Onze specialisten in de toonzalen zullen u graag helpen over alle informatie die u nodig heeft voor tegels en materialen.
